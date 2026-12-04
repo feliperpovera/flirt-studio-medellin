@@ -6,7 +6,7 @@
 PAGES = [
 {
 "slug": "ser-modelo-webcam",
-"title": "Quiero ser modelo webcam: empieza sin experiencia en Medellín | Flirt",
+"title": "Quiero ser modelo webcam: trabajo sin experiencia en Medellín | Flirt",
 "desc": "¿Quieres ser modelo webcam? En Flirt Studio empiezas sin experiencia: capacitación, kit inicial gratuito y el 60% de tus sesiones. Aplica en 2 minutos.",
 "h1": "¿Quieres ser modelo webcam? Empieza sin experiencia",
 "lead": "Si estás pensando en ser modelo webcam, lo más importante es empezar en un lugar que te enseñe, te cuide y te pague lo justo. Así funciona ser modelo web cam en Medellín con Flirt Studio, en Laureles.",
@@ -44,7 +44,7 @@ PAGES = [
 },
 {
 "slug": "estudio-webcam-medellin",
-"title": "Estudio webcam en Laureles, Medellín (Metro Floresta) | Flirt Studio",
+"title": "Estudio webcam en Laureles, Medellín: trabaja con nosotras | Flirt Studio",
 "desc": "Estudio webcam en Medellín, en Laureles a pasos del Metro Floresta. Habitaciones equipadas, el 60% de tus sesiones y pagos quincenales. Conoce el estudio.",
 "h1": "Estudio webcam en Laureles, Medellín",
 "lead": "Flirt Studio es un estudio webcam en el barrio Laureles de Medellín, a pasos de la estación Floresta del Metro. Un espacio seguro y profesional donde empiezas sin experiencia.",
@@ -77,7 +77,8 @@ PAGES = [
 },
 {
 "slug": "empleo-modelo-webcam",
-"title": "Vacante: modelo webcam en Medellín — postúlate hoy | Flirt Studio",
+"jobposting": True,
+"title": "Empleo modelo webcam Medellín: vacante +18 sin experiencia | Flirt Studio",
 "desc": "Vacante de modelo webcam en Medellín. Casting abierto: +18, sin experiencia, presencial en Laureles. Ganas el 60% de tus sesiones y pagos quincenales.",
 "h1": "Vacante: modelo webcam en Medellín — postúlate hoy",
 "lead": "Casting abierto en Flirt Studio. Buscamos mujeres mayores de 18 años con ganas de crecer. No necesitas experiencia: te formamos desde el primer día.",
@@ -116,7 +117,7 @@ PAGES = [
 },
 {
 "slug": "cuanto-gana-una-modelo-webcam",
-"title": "¿Cuánto gana una modelo webcam en Medellín? | Flirt Studio",
+"title": "Salario de modelo webcam en Medellín: ¿cuánto gana? | Flirt Studio",
 "desc": "¿Cuánto gana una modelo webcam? En Flirt Studio recibes el 60% de tus sesiones con pagos quincenales. Qué influye en tus ingresos y cómo crecer.",
 "h1": "¿Cuánto gana una modelo webcam?",
 "lead": "La respuesta corta: depende de tus horas, tu constancia y tu conexión con la audiencia. Lo que sí es fijo en Flirt Studio es tu parte: el 60% de lo que generas en tus sesiones.",
@@ -153,11 +154,11 @@ POSTS = [
 "title": "¿Qué es ser modelo webcam? Guía del modelaje webcam | Flirt Studio",
 "desc": "Qué es modelo webcam, cómo funciona el modelaje webcam y cómo ser modelo webcam sin experiencia en un estudio de Medellín. Guía clara y sin rodeos.",
 "h1": "¿Qué es ser modelo webcam?",
-"lead": "Ser modelo webcam es transmitir en vivo en plataformas internacionales, conversar con tu audiencia y generar ingresos por tus sesiones. Aquí te explicamos cómo funciona el modelaje webcam, sin rodeos.",
+"lead": "Ser modelo webcam es un trabajo para mujeres mayores de 18 años: trabajas por cámara para plataformas internacionales, conversar con tu audiencia y generar ingresos por tus sesiones. Aquí te explicamos cómo funciona el modelaje webcam, sin rodeos.",
 "wa_msg": "Hola, leí qué es ser modelo webcam y quiero más información", "wa_loc": "blog-que-es",
 "body": """
 <h2>Qué es modelo webcam</h2>
-<p>Una modelo webcam es una mujer mayor de edad que transmite en vivo desde una cámara en plataformas internacionales. Los usuarios la ven, conversan con ella por chat y pagan con propinas, shows privados o contenido. Ella decide qué muestra y qué no.</p>
+<p>Una modelo webcam es una mujer mayor de edad que trabaja por cámara, desde un estudio o desde casa, para plataformas internacionales. Los usuarios la ven, conversan con ella por chat y pagan con propinas, shows privados o contenido. Ella decide qué muestra y qué no.</p>
 <h2>Cómo funciona el modelaje webcam</h2>
 <ol>
 <li><strong>Plataformas:</strong> sitios internacionales donde transmites y cobras.</li>
@@ -171,8 +172,8 @@ POSTS = [
 <p>Necesitas ser mayor de 18 años y tener ganas de aprender; la experiencia no es requisito. Te contamos el proceso completo en <a href="/ser-modelo-webcam/">cómo ser modelo webcam en 4 pasos</a>.</p>
 """,
 "faq": [
-("¿Qué es ser modelo webcam?", "Es transmitir en vivo en plataformas internacionales y generar ingresos por tus sesiones, decidiendo siempre tus propios límites."),
-("¿El modelaje webcam es lo mismo que el modelaje digital?", "Sí, son dos nombres para lo mismo: transmitir en vivo por cámara en plataformas internacionales."),
+("¿Qué es ser modelo webcam?", "Es un trabajo por cámara para plataformas internacionales con el que generas ingresos por tus sesiones, decidiendo siempre tus propios límites."),
+("¿El modelaje webcam es lo mismo que el modelaje digital?", "Sí, son dos nombres para lo mismo: trabajar por cámara para plataformas internacionales."),
 ],
 "related": ["ser-modelo-webcam", "cuanto-gana-una-modelo-webcam", "blog/como-proteger-tu-privacidad-como-modelo-webcam"],
 },

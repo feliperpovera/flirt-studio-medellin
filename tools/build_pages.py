@@ -80,6 +80,14 @@ def cta(msg, loc, label, text):
             f'<a href="{url}" id="wa-{loc}" class="btn btn-primary wa-click" data-wa-location="{loc}" '
             f'target="_blank" rel="noopener">{WA_ICON} {label}</a></div>')
 
+# Oferta de empleo para Google Empleos. ponytail: validThrough fijo, renovar cada año al rebuild.
+JOB = {"@context": "https://schema.org", "@type": "JobPosting", "title": "Modelo webcam (sin experiencia)",
+    "description": "<p>Flirt Studio, estudio webcam en Laureles (Medellín), contrata mujeres mayores de 18 años, con o sin experiencia. Trabajo presencial en el estudio.</p><ul><li>Ganas el 60% de tus sesiones con pagos quincenales.</li><li>Kit inicial gratuito y capacitación desde el primer día.</li><li>Hoy hay cupos en el turno noche (10 p.m. a 6 a.m.).</li></ul><p>Requisito: ser mayor de 18 años con documento vigente. Postúlate por WhatsApp al +57 333 226 8616.</p>",
+    "datePosted": TODAY, "validThrough": f"{int(TODAY[:4]) + 1}-12-31T23:59",
+    "hiringOrganization": {"@type": "Organization", "name": "Flirt Studio", "sameAs": SITE + "/", "logo": SITE + "/assets/logo.png"},
+    "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Medellín", "addressRegion": "Antioquia", "addressCountry": "CO"}},
+    "directApply": False}
+
 def page(p, kind):
     url = f"{SITE}/{p['slug']}/"
     crumbs = [("Inicio", "/")]
@@ -95,6 +103,8 @@ def page(p, kind):
                    "author": {"@type": "Organization", "name": "Equipo Flirt Studio", "url": SITE + "/"},
                    "publisher": {"@type": "Organization", "name": "Flirt Studio", "logo": SITE + "/assets/logo.png"},
                    "image": SITE + "/assets/" + p.get("img", "promo-2.jpg"), "mainEntityOfPage": url})
+    if p.get("jobposting"):
+        ld.append(JOB)
     if p.get("faq"):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}}
