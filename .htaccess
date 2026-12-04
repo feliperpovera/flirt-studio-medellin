@@ -1,0 +1,5 @@
+# Páginas viejas del sitio anterior (Mobirise) -> páginas nuevas
+Redirect 301 /page1.html /
+Redirect 301 /page2.html /
+Redirect 301 /page3.html /blog/
+Redirect 301 /page4.html /

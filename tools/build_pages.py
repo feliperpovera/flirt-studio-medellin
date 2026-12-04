@@ -46,6 +46,7 @@ EXTRA_CSS = """<style>
 </style>"""
 
 SCRIPT = """<script>
+  document.querySelectorAll('.year').forEach(e=>e.textContent=new Date().getFullYear());
   const header=document.getElementById('header');
   addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>30));
   header.classList.add('scrolled');
