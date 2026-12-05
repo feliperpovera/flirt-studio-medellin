@@ -85,7 +85,7 @@ JOB = {"@context": "https://schema.org", "@type": "JobPosting", "title": "Modelo
     "description": "<p>Flirt Studio, estudio webcam en Laureles (Medellín), contrata mujeres mayores de 18 años, con o sin experiencia. Trabajo presencial en el estudio.</p><ul><li>Ganas el 60% de tus sesiones con pagos quincenales.</li><li>Kit inicial gratuito y capacitación desde el primer día.</li><li>Hoy hay cupos en el turno noche (10 p.m. a 6 a.m.).</li></ul><p>Requisito: ser mayor de 18 años con documento vigente. Postúlate por WhatsApp al +57 333 226 8616.</p>",
     "datePosted": TODAY, "validThrough": f"{int(TODAY[:4]) + 1}-12-31T23:59",
     "hiringOrganization": {"@type": "Organization", "name": "Flirt Studio", "sameAs": SITE + "/", "logo": SITE + "/assets/logo.png"},
-    "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Medellín", "addressRegion": "Antioquia", "addressCountry": "CO"}},
+    "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "streetAddress": "Laureles, cerca a la estación Floresta del Metro", "postalCode": "050031", "addressLocality": "Medellín", "addressRegion": "Antioquia", "addressCountry": "CO"}},
     "directApply": False}
 
 def page(p, kind):
