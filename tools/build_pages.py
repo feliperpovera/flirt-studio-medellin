@@ -52,19 +52,6 @@ SCRIPT = """<script>
   header.classList.add('scrolled');
   const burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
   burger.addEventListener('click',()=>navLinks.classList.toggle('open'));
-  (function(){
-    const banner=document.getElementById('cookieBanner'); if(!banner)return;
-    let decided=false; try{decided=!!localStorage.getItem('flirt_consent');}catch(e){}
-    if(!decided) setTimeout(()=>banner.classList.add('show'),1200);
-    function decide(v){
-      try{localStorage.setItem('flirt_consent',v);}catch(e){}
-      if(v==='granted'&&typeof gtag==='function'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}
-      (window.dataLayer=window.dataLayer||[]).push({event:'cookie_consent',consent_state:v});
-      banner.classList.remove('show');
-    }
-    document.getElementById('cookieAccept').addEventListener('click',()=>decide('granted'));
-    document.getElementById('cookieReject').addEventListener('click',()=>decide('denied'));
-  })();
   document.querySelectorAll('a[href*="wa.me"]').forEach(a=>a.addEventListener('click',()=>{
     (window.dataLayer=window.dataLayer||[]).push({event:'whatsapp_click',contact_method:'whatsapp',
       wa_location:a.dataset.waLocation||a.id||'sin-ubicacion',wa_button_id:a.id||'',link_url:a.href,
