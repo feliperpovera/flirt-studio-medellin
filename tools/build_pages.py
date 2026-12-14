@@ -84,6 +84,11 @@ def page(p, kind):
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + (u or f"/{p['slug']}/")}
         for i, (n, u) in enumerate(crumbs)]}]
+    if p.get("article"):  # página de apoyo con formato de artículo: autor/editor = la organización de la portada
+        org = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Flirt Studio", "url": SITE + "/"}
+        ld.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"],
+                   "datePublished": p["date"], "dateModified": TODAY, "inLanguage": "es", "author": org, "publisher": org,
+                   "image": SITE + "/assets/" + p.get("img", "promo-2.jpg"), "mainEntityOfPage": {"@type": "WebPage", "@id": url}})
     if kind == "post":
         ld.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"],
                    "datePublished": p.get("date", TODAY), "dateModified": TODAY, "inLanguage": "es-CO",
@@ -104,7 +109,7 @@ def page(p, kind):
     if rel:
         rel_html = '<h2>Sigue leyendo</h2><div class="related">' + "".join(
             f'<a href="/{x["slug"]}/">{html.escape(x["h1"])}<span>{html.escape(x["desc"][:90])}…</span></a>' for x in rel) + "</div>"
-    meta = f'<div class="meta">Por el equipo de Flirt Studio · Actualizado {TODAY}</div>' if kind == "post" else ""
+    meta = f'<div class="meta">Por el equipo de Flirt Studio · Actualizado <time datetime="{TODAY}">{TODAY}</time></div>' if kind == "post" else ""
     body = p["body"].replace("{CTA}", cta(p["wa_msg"], p["wa_loc"], p.get("cta_label", "Escríbenos por WhatsApp"), p.get("cta_text", "¿Lista para empezar? Te respondemos en menos de 30 minutos.")))
     return f"""<!DOCTYPE html>
 <html lang="es">

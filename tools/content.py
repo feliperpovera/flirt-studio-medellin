@@ -44,7 +44,7 @@ PAGES = [
 },
 {
 "slug": "estudio-webcam-medellin",
-"title": "Estudio webcam en Laureles, Medellín: trabaja con nosotras | Flirt Studio",
+"title": "Estudio webcam en Laureles, Medellín | Flirt Studio",
 "desc": "Estudio webcam en Medellín, en Laureles a pasos del Metro Floresta. Habitaciones equipadas, el 60% de tus sesiones y pagos quincenales. Conoce el estudio.",
 "h1": "Estudio webcam en Laureles, Medellín",
 "lead": "Flirt Studio es un estudio webcam en el barrio Laureles de Medellín, a pasos de la estación Floresta del Metro. Un espacio seguro y profesional donde empiezas sin experiencia.",
@@ -78,7 +78,7 @@ PAGES = [
 {
 "slug": "empleo-modelo-webcam",
 "jobposting": True,
-"title": "Empleo modelo webcam Medellín: vacante +18 sin experiencia | Flirt Studio",
+"title": "Empleo modelo webcam Medellín: vacante +18 | Flirt Studio",
 "desc": "Vacante de modelo webcam en Medellín. Casting abierto: +18, sin experiencia, presencial en Laureles. Ganas el 60% de tus sesiones y pagos quincenales.",
 "h1": "Vacante: modelo webcam en Medellín — postúlate hoy",
 "lead": "Casting abierto en Flirt Studio. Buscamos mujeres mayores de 18 años con ganas de crecer. No necesitas experiencia: te formamos desde el primer día.",
@@ -117,6 +117,7 @@ PAGES = [
 },
 {
 "slug": "cuanto-gana-una-modelo-webcam",
+"article": True, "date": "2026-11-13",
 "title": "Salario de modelo webcam en Medellín: ¿cuánto gana? | Flirt Studio",
 "desc": "¿Cuánto gana una modelo webcam? En Flirt Studio recibes el 60% de tus sesiones con pagos quincenales. Qué influye en tus ingresos y cómo crecer.",
 "h1": "¿Cuánto gana una modelo webcam?",
@@ -151,6 +152,7 @@ PAGES = [
 POSTS = [
 {
 "slug": "blog/que-es-ser-modelo-webcam",
+"date": "2026-11-13",
 "title": "¿Qué es ser modelo webcam? Guía del modelaje webcam | Flirt Studio",
 "desc": "Qué es modelo webcam, cómo funciona el modelaje webcam y cómo ser modelo webcam sin experiencia en un estudio de Medellín. Guía clara y sin rodeos.",
 "h1": "¿Qué es ser modelo webcam?",
@@ -179,6 +181,7 @@ POSTS = [
 },
 {
 "slug": "blog/iluminacion-y-camara-para-modelos-webcam",
+"date": "2026-11-13",
 "title": "Iluminación y cámara para modelos webcam: 8 tips prácticos | Flirt",
 "desc": "Tips de iluminación y cámara para modelos webcam: posición de la luz, encuadre, fondo y conexión. Mejores prácticas para verte profesional en cada show.",
 "h1": "Iluminación y cámara: 8 tips para verte profesional en cada show",
@@ -208,6 +211,7 @@ POSTS = [
 },
 {
 "slug": "blog/como-proteger-tu-privacidad-como-modelo-webcam",
+"date": "2026-11-13",
 "title": "Cómo proteger tu privacidad como modelo webcam: guía práctica | Flirt",
 "desc": "Mejores prácticas de privacidad y seguridad para modelos webcam: nombre artístico, bloqueo geográfico, fondo, redes sociales y pagos. Guía práctica.",
 "h1": "Cómo proteger tu privacidad como modelo webcam",
@@ -237,6 +241,7 @@ POSTS = [
 },
 {
 "slug": "blog/rutina-y-horarios-modelo-webcam",
+"date": "2026-11-13",
 "title": "Rutina y horarios de una modelo webcam: cómo ser constante | Flirt",
 "desc": "Mejores prácticas de rutina para modelos webcam: horarios fijos, metas por quincena, descanso y bienestar. Cómo la constancia hace crecer tus ingresos.",
 "h1": "Rutina y horarios: la constancia es tu mejor estrategia",
@@ -263,6 +268,7 @@ POSTS = [
 },
 {
 "slug": "blog/ingles-basico-para-modelos-webcam",
+"date": "2026-11-13",
 "title": "Inglés básico para modelos webcam: frases útiles | Flirt Studio",
 "desc": "Frases en inglés para modelos webcam: saludos, agradecimientos, preguntas para conversar y cómo poner límites con amabilidad. Tips para conectar mejor.",
 "h1": "Inglés básico para modelos webcam: frases para conectar",

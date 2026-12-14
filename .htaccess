@@ -1,3 +1,11 @@
+# URL canónica única: https://flirtstudiowebcam.com (sin www, sin index.html), 301 en un solo salto
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^ https://flirtstudiowebcam.com/%1 [R=301,L]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://flirtstudiowebcam.com%{REQUEST_URI} [R=301,L]
+
 # Páginas viejas del sitio anterior (Mobirise) -> páginas nuevas
 Redirect 301 /page1.html /
 Redirect 301 /page2.html /
