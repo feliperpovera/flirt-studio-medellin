@@ -92,7 +92,8 @@ PAGES = [
 <strong>Pago:</strong> 60% de tus sesiones, pagos quincenales<br>
 <strong>Requisito:</strong> ser mayor de 18 años con documento vigente</p>
 </div>
-<h2>Trabajo de webcam en Medellín: casting abierto</h2>
+<h2>Trabajo de modelo webcam en Medellín: casting abierto</h2>
+<p>Somos uno de los estudios webcam de Medellín que contrata modelos webcam sin experiencia. Si estás buscando trabajo como modelo webcam en Medellín, esta vacante es presencial en Laureles y te formamos desde cero.</p>
 <p>El proceso es corto y sin compromiso: nos escribes, agendamos una entrevista en el estudio, conoces las habitaciones y te explicamos cómo funcionan los pagos y la capacitación.</p>
 {CTA}
 <h2>Qué ofrecemos</h2>
