@@ -152,6 +152,52 @@ PAGES = [
 
 POSTS = [
 {
+"slug": "blog/derechos-contrato-e-impuestos-modelo-webcam",
+"date": "2026-12-22",
+"title": "Modelo webcam en Colombia: derechos, contrato e impuestos | Flirt",
+"desc": "Qué dicen la Corte Constitucional y la DIAN sobre el trabajo de modelo webcam en Colombia: contrato, imagen, datos, retención y seguridad social. Con fuentes.",
+"h1": "Modelo webcam en Colombia: derechos, contrato e impuestos",
+"lead": "Guía informativa para mayores de 18 años, con las normas y sentencias oficiales. Revisada el 22 de diciembre de 2026.",
+"wa_msg": "Hola, leí la guía de derechos y quiero más información", "wa_loc": "blog-derechos",
+"body": """
+<h2>¿Hay una ley especial?</h2>
+<p>No encontramos una ley vigente que regule solo el trabajo webcam. Se aplican las normas generales de trabajo, impuestos y datos personales, y lo que ha dicho la Corte Constitucional.</p>
+<h2>Contrato: manda la realidad</h2>
+<p>En la <a href="https://www.corteconstitucional.gov.co/relatoria/2021/T-109-21.htm" target="_blank" rel="noopener">Sentencia T-109 de 2021</a>, la Corte declaró que sí había contrato de trabajo entre una modelo embarazada y el dueño de un estudio. Miró tres cosas: servicio personal, subordinación y pago. Es un caso concreto: no significa que toda modelo sea empleada.</p>
+<h2>Tu imagen sigue siendo tuya</h2>
+<ul>
+<li>Autorizar el uso de tu imagen no es renunciar a ella. El permiso debe ser libre e informado: para qué, dónde, por cuánto y con qué pago (<a href="https://www.corteconstitucional.gov.co/relatoria/2018/t-407a-18.htm" target="_blank" rel="noopener">Sentencia T-407A de 2018</a>, sobre un video para adultos).</li>
+<li>En un caso de rodaje, la Corte ordenó retirar el contenido en tres días y permitir que se retire el consentimiento (<a href="https://www.corteconstitucional.gov.co/relatoria/2026/T-379-26.htm" target="_blank" rel="noopener">Sentencia T-379 de 2026</a>).</li>
+</ul>
+<h2>Tus datos</h2>
+<p>Los datos sobre vida sexual y los biométricos son sensibles y, por regla general, exigen tu autorización explícita. Puedes pedir prueba de esa autorización, saber para qué los usan y quejarte ante la Superintendencia de Industria y Comercio (<a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981" target="_blank" rel="noopener">Ley 1581 de 2012</a>).</p>
+<h2>Impuestos: depende de quién te paga</h2>
+<ul>
+<li><strong>El estudio te contrata:</strong> el estudio practica la retención.</li>
+<li><strong>El estudio cobra por ti con un contrato de mandato:</strong> también practica la retención (<a href="http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr014.html" target="_blank" rel="noopener">Estatuto Tributario, artículo 368</a>).</li>
+<li><strong>Una plataforma extranjera te paga directo:</strong> nadie te retiene, pero el ingreso se declara.</li>
+</ul>
+<p>La tarifa depende del tipo de pago y de si declaras renta (<a href="https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_10466_2019.htm" target="_blank" rel="noopener">Oficio DIAN 10466 de 2019</a>). Pide siempre tu certificado de retención.</p>
+<h2>Salud, pensión y ARL</h2>
+<p>Con contrato de prestación de servicios y un ingreso de un salario mínimo o más, cotizas sobre mínimo el 40 % del ingreso mensual sin IVA: 12,5 % a salud y 16 % a pensión. La ARL es obligatoria si el contrato dura más de un mes (<a href="https://www.ugpp.gov.co/wp-content/uploads/2026/01/ABC-Trabajador-Independiente-Contrato-Prestacion-Servicios.pdf" target="_blank" rel="noopener">guía de la UGPP, enero de 2026</a>).</p>
+<h2>Cinco preguntas antes de firmar</h2>
+<ol>
+<li>¿Qué tipo de contrato es y me dan copia?</li>
+<li>¿Qué porcentaje recibo y cada cuánto pagan?</li>
+<li>¿Quién practica la retención y me entrega el certificado?</li>
+<li>¿Dónde se publica mi imagen y cómo pido retirarla?</li>
+<li>¿Cómo guardan mis documentos y mis datos?</li>
+</ol>
+{CTA}
+<p>Esta guía es informativa y no reemplaza la asesoría de un abogado o un contador.</p>
+""",
+"faq": [
+("¿Una modelo webcam paga impuestos en Colombia?", "Sus ingresos se tienen en cuenta en la declaración de renta. Si le paga un estudio, el estudio practica la retención; si le paga directo una plataforma extranjera, no hay retención, pero el ingreso se declara."),
+("¿Una modelo webcam tiene contrato de trabajo?", "Depende de cómo se trabaja en la realidad. La Corte Constitucional reconoció un contrato de trabajo en la Sentencia T-109 de 2021, en un caso concreto."),
+],
+"related": ["blog/como-proteger-tu-privacidad-como-modelo-webcam", "cuanto-gana-una-modelo-webcam", "ser-modelo-webcam"],
+},
+{
 "slug": "blog/que-es-ser-modelo-webcam",
 "date": "2026-11-13",
 "title": "¿Qué es ser modelo webcam? Guía del modelaje webcam | Flirt Studio",
